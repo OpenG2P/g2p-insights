@@ -50,7 +50,7 @@ The container loads `.sql` files from `postgres/init/` in order at first start:
 cd test-stack
 cp .env.example .env             # then add OPENROUTER_API_KEY if you have one
 make up-full                     # backend + Superset (~3-4 min); frontend runs via `make ui`
-make seed-md                     # snapshot Ethiopia geo from master-data.trial.openg2p.org
+make seed-md                     # snapshot Ethiopia geo from master-data-staff-api.trial.openg2p.org
 make seed                        # 10k individuals (idempotent — TRUNCATEs first)
 make seed-dash                   # sample embedded "Registry Overview" dashboard in Superset
 make smoke                       # health + count check
@@ -73,7 +73,7 @@ way (see `backend/.../superset_service.py`).
 ## Master Data Service
 
 The seeder talks to whatever URL is in `MASTERDATA_URL` (default
-`https://master-data.trial.openg2p.org`, settable per-deployment in `.env`).
+`https://master-data-staff-api.trial.openg2p.org`, settable per-deployment in `.env`).
 
 - `make seed-md` walks the geo hierarchy via `/geo/get_g2p_geo_levels` and
   `/geo/get_g2p_geo_level_values` and writes `postgres/cache/ethiopia_geo.json`.

@@ -102,7 +102,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--mds",
-        default=os.environ.get("MASTERDATA_URL", "https://master-data.trial.openg2p.org"),
+        default=os.environ.get("MASTERDATA_URL", "https://master-data-staff-api.trial.openg2p.org"),
     )
     parser.add_argument("--out", default="postgres/cache/ethiopia_geo.json")
     parser.add_argument("--country", default="ET")  # informational

@@ -72,7 +72,7 @@ export INSIGHT_CATALOG_PATH="${INSIGHT_CATALOG_PATH:-$(pwd)/../test-stack/postgr
 export INSIGHT_SUPERSET__URL="${INSIGHT_SUPERSET__URL:-http://localhost:8088}"
 export INSIGHT_SUPERSET__USERNAME="${INSIGHT_SUPERSET__USERNAME:-admin}"
 export INSIGHT_SUPERSET__PASSWORD="${INSIGHT_SUPERSET__PASSWORD:-admin}"
-export INSIGHT_MASTERDATA__URL="${INSIGHT_MASTERDATA__URL:-https://master-data.trial.openg2p.org}"
+export INSIGHT_MASTERDATA__URL="${INSIGHT_MASTERDATA__URL:-https://master-data-staff-api.trial.openg2p.org}"
 
 # LLM — caller should export ANTHROPIC_API_KEY before running this script.
 if [ -z "$ANTHROPIC_API_KEY" ]; then

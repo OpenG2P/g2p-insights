@@ -378,7 +378,7 @@ def parse_args() -> Args:
     parser.add_argument(
         "--mds", default=os.environ.get(
             "MASTERDATA_URL",
-            "https://master-data.trial.openg2p.org",
+            "https://master-data-staff-api.trial.openg2p.org",
         ),
     )
     ns = parser.parse_args()

@@ -8,7 +8,7 @@ name: g2p-insight-test
 #   frontend  — React app
 #
 # Master Data Service: NOT brought up locally. Insight talks to whatever URL
-# is in MASTERDATA_URL (default master-data.trial.openg2p.org). Make it
+# is in MASTERDATA_URL (default master-data-staff-api.trial.openg2p.org). Make it
 # overridable via .env.
 
 services:
@@ -63,7 +63,7 @@ services:
     entrypoint: ["/bin/bash", "/app/docker-init.sh"]
 
   # Local Master Data Service simulation. Keeps the stack fully self-contained
-  # (no dependency on master-data.trial.openg2p.org) and serves the SAME geo
+  # (no dependency on master-data-staff-api.trial.openg2p.org) and serves the SAME geo
   # hierarchy that seed_data.py uses, so registry rows and /geo values align.
   mock-mds:
     build:
